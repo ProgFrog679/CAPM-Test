@@ -1,0 +1,5 @@
+𝐸(𝑟𝑖) = 𝑟𝑓 + [𝐸(𝑟𝑀) − 𝑟𝑓]𝛽𝑖
+Variables:
+Risk Free Rate of Return (GOV Bonds, etc.): Rf
+Beta of asset = Ba
+ERm = Expected return of the market portfolio
