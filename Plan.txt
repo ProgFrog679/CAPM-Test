@@ -3,3 +3,5 @@ Variables:
 Risk Free Rate of Return (GOV Bonds, etc.): Rf
 Beta of asset = Ba
 ERm = Expected return of the market portfolio
+
+I'm going to be using the yahoo finance scraper (yfinance library) to get the latest data from yahoo finance.
